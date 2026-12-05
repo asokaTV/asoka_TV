@@ -6,9 +6,6 @@ https://river-3-348.rtbcdn.ru/hls-vod/wtJX0pzGYokSMHw3ok1nXA/1796492488/3282/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-20/aa/c2/aac2a892a35d5ffd2dd2b7fb6b8b9889.jpg", Сводные сестры (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-3-311.rtbcdn.ru/hls-vod/_U3WYlHYh7PmtXHPmnXUmA/1796492488/1790/0x5000c500e7125ccd/abd11ff985844b3d9fad7b822fe49c17.mp4.m3u8?i=1920x1080_4028&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-24/99/e6/99e65949db0906d1f7a35d5d8c1b37d5.jpg", Окей Мадам 2 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-3-372.rtbcdn.ru/hls-vod/5hlfY5UrCjdUFbL7UJITvg/1796492489/2576/0x5000039ce833a301/fe8f8eaf2bc94a629e3b1d9f020a361e.mp4.m3u8?i=1920x800_2401&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-24/4e/a1/4ea1e758fb6e234fa561d89e648af8c2.jpg", Стажёр (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-3-311.rtbcdn.ru/hls-vod/n-5QSZ9pfCH83zr1vjDjgw/1796492489/3548/0x5000c500fad6b4d6/a8fe581d81094fa49cf37acd3fd401a9.mp4.m3u8?i=1920x1040_2528&streams=v1a1
@@ -24,6 +21,9 @@ https://river-3-311.rtbcdn.ru/hls-vod/0BgHiWFlRh40phjQ29tFZg/1796492490/3574/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-15/b5/b6/b5b6542ec70076b020f244025da70dd0.jpg", Приглашение (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-3-311.rtbcdn.ru/hls-vod/9Vj-DMTTQJhlFiQIjC5R6g/1796492490/2592/0x5000039ce8397bc1/2ab1c89b32a94c95be8da9ab9f559d9b.mp4.m3u8?i=2560x1384_4034&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/51/94/5194096d7fd2cf33f02dc553d8ad91c2.jpg", Приглашение (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/qwhGM09TiyNSqHhLAuu1VQ/1796492575/3552/0x5000c500fadeef18/cf7946d2c6214cf3855afcff54e6da8f.mp4.m3u8?i=3840x2072_2581&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-25/c9/14/c91450aebbea14e6b0ea94685324ec59.jpg", Социальная расплата (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-3-311.rtbcdn.ru/hls-vod/BoGq7kwKBRsjkFtStldMEg/1796492491/2516/0x5000039ce8392641/831391acf4f24ed39ff0b559ef634193.mp4.m3u8?i=1920x800_1076&streams=v1a1
@@ -66,6 +66,9 @@ https://river-3-343.rtbcdn.ru/hls-vod/1sjer92hDID81V6vnO897Q/1796492498/2620/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-27/88/21/88218166e2df38d1b56d7ed56deb8982.jpg", Терапия Камино: Найди свой путь (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-3-348.rtbcdn.ru/hls-vod/m6LT6loFLt-0ZzRM9w7R4w/1796492496/2608/0x5000039ce8382ead/85706ff721b7419dab9f7ed056ca3966.mp4.m3u8?i=848x476_885&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-16/e7/1d/e71dfc8e973a271b2989035e10c27ee9.jpg", Терапия Камино: Найди свой путь (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-411.rtbcdn.ru/hls-vod/CxoNVym3BBeXVOY3absYJw/1796492531/3476/0x5000c500fae07ae3/bdd639c3595040deab84ffcbf8e9e830.mp4.m3u8?i=848x476_885&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-18/e4/41/e441ae026264619d07dbeea739d4c64b.jpg", Уличный боец (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-3-311.rtbcdn.ru/hls-vod/2vi4jk5cG36m-GvqAqyofQ/1796492496/3584/0x5000c500faed498f/551449b0842e46c0bbeb6e3ef5445ba0.mp4.m3u8?i=1920x1008_3179&streams=v1a1
@@ -87,6 +90,9 @@ https://river-3-343.rtbcdn.ru/hls-vod/PmlNDmW_HSh-W6av1KaeAw/1796492502/2454/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-05/7a/4a/7a4a59974dd42a0d53854065466c08e2.jpg", В чужой шкуре (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/aEKcxbDcxKrhB5RPiWyv-A/1796492502/3560/0x5000c500fad7a3f1/62f33748c39f440ca44fc458ded425f7.mp4.m3u8?i=1920x1080_5274&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-14/1c/ac/1cac5d51553e14d4c4a9ac42b66d15e8.jpg", В чужой шкуре (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-441.rtbcdn.ru/hls-vod/J-W5CGaY99imNFgUIP0W4w/1796492640/3490/0x5000c500fad7f031/8141bb2ffce241a2912ed30d9139e2a4.mp4.m3u8?i=1920x1080_5136&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-12/e6/ba/e6ba1e06c97ebef8902a9ef62f5da5f1.jpg", Евангелие Рождества (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/6GLgYu6sAyuWuu9N78-NFg/1796492503/2562/0x5000039ce83a1271/2319f307d1444f859a878ecbe12dd9d4.mp4.m3u8?i=1920x1080_2668&streams=v1a1
@@ -225,9 +231,6 @@ https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/vcDgTzGPICWeeAGGsxpTeA/1796492530/
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-16/ce/22/ce22e6155e76f5ac9660d5d44f7a8707.jpg", Надежда (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-437.rtbcdn.ru/hls-vod/Lcf4KFXkCS56QZhbPdi-hA/1796492530/2610/0x5000039ce83a115d/8aac77dc27a8485a9f9511d818e2b579.mp4.m3u8?i=1920x800_3753&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-16/e7/1d/e71dfc8e973a271b2989035e10c27ee9.jpg", Терапия Камино: Найди свой путь (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-411.rtbcdn.ru/hls-vod/CxoNVym3BBeXVOY3absYJw/1796492531/3476/0x5000c500fae07ae3/bdd639c3595040deab84ffcbf8e9e830.mp4.m3u8?i=848x476_885&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-07/fe/50/fe507911e94a839960d33170a3a707be.jpg", Де Голль: Железный век (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-439.rtbcdn.ru/hls-vod/WI__U23mrIKe6KQWygAGDA/1796492531/2225/0x5000c500e828cf68/1e5e02d0dc3c424f8dae7bfe05282069.mp4.m3u8?i=1920x800_2470&streams=v1a1
@@ -273,6 +276,9 @@ https://river-4-417.rtbcdn.ru/hls-vod/ttQTA2Y7lZ-mBv1kKIXd0g/1796492536/3484/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/fb/29/fb29eb25a6f57cfa914913e222cbab03.jpg", Унабомбер (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/EDlLXesMljHF3w-GrvO7Lw/1796492537/3548/0x5000c500fad6b283/1a577bada8b349348534b70aa6d9de99.mp4.m3u8?i=1920x1080_4912&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/be/7a/be7aed6944022d3e8b5b859ff535bb83.jpg", Унабомбер (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-3-3108.rtbcdn.ru/hls-vod/8nOt97-QHsW5LEXbJlk57Q/1796492546/2582/0x5000039ce8705a4d/5588f3c6fa0448558d45c97bba81dc9c.mp4.m3u8?i=1920x1080_2295&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-28/f5/1e/f51e12f42d9f3546cc2f5c608fc6a140.jpg", Корни: Сага о вампирах (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-3-3124.rtbcdn.ru/hls-vod/eO_6lgBLnKFSzSUF1UMc5g/1796492537/2650/0x5000039ce863ead5/cb866cb3d6b449d59dc8a8bb056ae784.mp4.m3u8?i=1920x1080_1309&streams=v1a1
@@ -336,9 +342,6 @@ https://river-4-417.rtbcdn.ru/hls-vod/LKQtMzLOFdZlILG1VaqZIw/1796492545/3542/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-24/23/b5/23b5d769c356d1ac59f1c0dab34dcde7.jpg", Синяя коробка (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-478.rtbcdn.ru/hls-vod/DU1mPzQt6IITvKz4VVcKpg/1796492545/3556/0x5000c500faed33f9/1801ec39fc0645b3912a83b22e9e76d8.mp4.m3u8?i=1920x1080_1509&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/be/7a/be7aed6944022d3e8b5b859ff535bb83.jpg", Унабомбер (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-3-3108.rtbcdn.ru/hls-vod/8nOt97-QHsW5LEXbJlk57Q/1796492546/2582/0x5000039ce8705a4d/5588f3c6fa0448558d45c97bba81dc9c.mp4.m3u8?i=1920x1080_2295&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-03/eb/ea/ebea8f47e5ad275732bd7ca8f37416f4.jpg", Не те девушки (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-483.rtbcdn.ru/hls-vod/ySNMjq73YmIjBcaoKes5AQ/1796492547/3484/0x5000c500faecd30b/f906b4fe9c2e48a9a34a1304ac8a7894.mp4.m3u8?i=1920x1040_3510&streams=v1a1
@@ -378,6 +381,12 @@ https://river-4-481.rtbcdn.ru/hls-vod/DX6nSVhjTNB6TEOLBggixA/1796492550/2074/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-15/e5/c7/e5c77104601dfa62ae3daaee71f19c80.jpg", Материнская гордость (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-6-604.rtbcdn.ru/hls-vod/32PtjfBbdm3V3MrC9zaPiA/1796492551/2594/0x5000039ce83a4ecd/9f70ca7d7ec94ca0a18eed57cd587875.mp4.m3u8?i=1920x800_4307&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-19/5b/a6/5ba6caa402ec9c52e008669b70f8c766.jpg", Материнская гордость (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+https://river-4-403.rtbcdn.ru/hls-vod/YWUzY_12oJTBeepnNo9dpA/1796492599/3554/0x5000c500fad6b32c/22c41f827d714716a1e2a9e3aa0df95e.mp4.m3u8?i=1920x800_6606&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-14/e3/9f/e39fd6fd946dff97a133ba54cf76024b.jpg", Материнская гордость (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-418.rtbcdn.ru/hls-vod/h8cVKdvJIeQbUBw1gz2Mmw/1796492602/3544/0x5000c500fae077db/35003748aaa14f998fcf95ed5a66630f.mp4.m3u8?i=1920x1080_4575&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-10/06/5e/065e74b9b13bd410f11eb2a9c0875ef6.jpg", Свет (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-403.rtbcdn.ru/hls-vod/J3TKPj_vtiES7gsSWks0Ow/1796492551/3588/0x5000c500faecc22a/0e563726151647b3bebb2b1d0e02f8a8.mp4.m3u8?i=848x424_798&streams=v1a1
@@ -573,6 +582,9 @@ https://river-4-428.rtbcdn.ru/hls-vod/wOgckk-DinKuUrHx923_CQ/1796492571/3558/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-11/7a/80/7a8099cbd35f9d6b3ca8a4b82da6cb7b.jpg", Магеллан (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-425.rtbcdn.ru/hls-vod/K01lZgdJ3BIbnK7vhKWbZQ/1796492571/3554/0x5000c500fad7bf2b/e3fc8978d2ee469c9306c2aaed8f76f7.mp4.m3u8?i=1920x1080_2284&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-20/ec/d7/ecd77c2d3866cebb88461d2060c3fb9c.jpg", Магеллан (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-6-603.rtbcdn.ru/hls-vod/E5jiNzmSpt-OC_pKZMy4Uw/1796492697/3280/0x5000c500fa776b4e/26f4b1f6fa9a4815965981d7efe7776d.mp4.m3u8?i=1920x1080_2707&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-16/6d/ee/6dee5b30eb0b1ccae650cc9c08e6fb15.jpg", Главы государств (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-475.rtbcdn.ru/hls-vod/TEt71pC1ROOHbrYybIoV9w/1796492572/3552/0x5000c500fade8e04/f215484ec1a94b56af25751e655c3f2f.mp4.m3u8?i=1920x800_8730&streams=v1a1
@@ -597,9 +609,6 @@ https://river-4-436.rtbcdn.ru/hls-vod/kEDKbFVQLdKXP6YS6tkwNw/1796492574/3332/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-12/0c/3b/0c3bb24af041bf65a666e5b7ed989ddf.jpg", Молоды и влюблены (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-475.rtbcdn.ru/hls-vod/Ojk-de-KNArA5iD5y952jQ/1796492575/2201/0x5000c500e8146001/006c507a5ea6405ca7418c54d1e9a8ce.mp4.m3u8?i=3840x2160_7079&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/51/94/5194096d7fd2cf33f02dc553d8ad91c2.jpg", Приглашение (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/qwhGM09TiyNSqHhLAuu1VQ/1796492575/3552/0x5000c500fadeef18/cf7946d2c6214cf3855afcff54e6da8f.mp4.m3u8?i=3840x2072_2581&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-15/6e/53/6e530a6a5653aeda3fe61fb08cc6d32f.jpg", Трубы прорвало (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-475.rtbcdn.ru/hls-vod/E7YEfWUl2H1EsHkaqnBhiw/1796492576/3586/0x5000c500faded43d/6473d3e06d614ba486eca229ae2aadbf.mp4.m3u8?i=848x458_1222&streams=v1a1
@@ -630,12 +639,18 @@ https://river-4-425.rtbcdn.ru/hls-vod/J59aI0ZtCZKwb3RBgi-9Ug/1796492579/3482/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-03/b0/32/b03293040948db50c319f0ec9c08134b.jpg", Река крови (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-449.rtbcdn.ru/hls-vod/6NgrLAqSQhhe41HleFU0qw/1796492579/3548/0x5000c500fac8e374/76d46a0063ac4a63a0988344b45b6a96.mp4.m3u8?i=1920x1080_3423&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-15/8b/60/8b6068e43fcc4e009bcffc5112d7cbe8.jpg", Река крови (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/H9lQvVCP0bmQZErQuCIFtQ/1796492590/3574/0x5000c500fa77eb1e/edc1dd8be4d748658d34d7a0f1385dac.mp4.m3u8?i=1920x1080_3423&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-03/22/be/22be4fab69a367b3a70881d2f92e9331.jpg", СОУЛМ8ЙТ (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-456.rtbcdn.ru/hls-vod/wwtUR3Rc2R48ZQgHbtcl9Q/1796492579/2201/0x5000c5007446d3dc/2b70fc0c91e1487fbc38afdcab38b686.mp4.m3u8?i=1920x800_1773&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-03/9e/89/9e8934caef3e7bd16435c2e95a772d2b.jpg", Святилище (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-439.rtbcdn.ru/hls-vod/XkCMhksLdFIhXqe4w38I2A/1796492579/3476/0x5000c500faed1762/46598f2cf4bc46538cbaf6fc86cea6ea.mp4.m3u8?i=1920x1080_1787&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-16/53/8b/538b63a7cd158e2c537e1f67569551f5.jpg", Святилище (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-419.rtbcdn.ru/hls-vod/wDscxU3wSThR-zPV5SyEvQ/1796492600/3554/0x5000c500fad6b32c/2f401081b64a4bf7a1a3a56a62fcabbb.mp4.m3u8?i=1920x912_1652&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-05/cb/e8/cbe8aeae782ce82389cd51dc0dc3eb99.jpg", Коллектор (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-481.rtbcdn.ru/hls-vod/was-hJyQWPPwkH7rUmKRdg/1796492580/3342/0x5000c500e9ed6502/ee2be6deec044e8ca79d51a16cc296a5.mp4.m3u8?i=1920x1080_4352&streams=v1a1
@@ -666,6 +681,9 @@ https://river-4-475.rtbcdn.ru/hls-vod/wYbaPaVlFTmt0cYin6dglw/1796492585/3482/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-14/6b/fc/6bfc01cdb708b4c936f83083dbe060fc.jpg", Агентура (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-424.rtbcdn.ru/hls-vod/VNEFzw0hOgKjlErRTjHk7w/1796492585/3554/0x5000c500e9ed16f7/c966db0bbfa7453ebba0faaa9405157f.mp4.m3u8?i=1920x1080_4361&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-02/03/1b/031b43d8702ca9110eb54e0d873e5233.jpg", Агентура (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-423.rtbcdn.ru/hls-vod/CgzDS2huOR_ls-jIAXozCA/1796492676/2650/0x5000039ce868ff61/6bfbf4bb8ca943678c76f0cbfdc2be95.mp4.m3u8?i=1920x1080_1822&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-14/19/92/1992cbbdf17fea2f00137464848c3e57.jpg", Видения Хлои Кейн (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-419.rtbcdn.ru/hls-vod/s7ap89czC-pAAUxqSw7UZA/1796492588/2516/0x5000039ce839a1e5/599adb57c5634de2ac2939a12327f66f.mp4.m3u8?i=1920x800_3868&streams=v1a1
@@ -690,12 +708,12 @@ https://river-4-475.rtbcdn.ru/hls-vod/2zEKfapW9mQ4Id89IY4lyw/1796492589/3560/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/e0/63/e063b12900abd239853f01f15b3e09d0.jpg", Королевский страж (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-6-603.rtbcdn.ru/hls-vod/7i1bxtP8QKpecl4sO_FeFA/1796492590/3578/0x5000c500e9cf2941/2a9b001a615a4a099e203d01679581d4.mp4.m3u8?i=1920x1080_1911&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-29/d9/9c/d99c98923e0ea9c8bc8453f167a04a7d.jpg", Королевский страж (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-419.rtbcdn.ru/hls-vod/YBUpCoPfd5RM7fQUaoRxWg/1796492595/3552/0x5000c500faecedce/0c8be1ca85c44ae2bb386f1b4e95b4a7.mp4.m3u8?i=1920x1080_2127&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/73/ba/73bae6a71724b67599f11bdc3a8f8161.jpg", Американка за границей (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-477.rtbcdn.ru/hls-vod/0B0viuaNqO49DITqh3RHtw/1796492590/2078/0x5000c500f1e59b02/e1b57fad676240a49e0aa819f9f3f01f.mp4.m3u8?i=848x480_874&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-15/8b/60/8b6068e43fcc4e009bcffc5112d7cbe8.jpg", Река крови (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/H9lQvVCP0bmQZErQuCIFtQ/1796492590/3574/0x5000c500fa77eb1e/edc1dd8be4d748658d34d7a0f1385dac.mp4.m3u8?i=1920x1080_3423&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/c4/f7/c4f797cfa593b3b336c83a94edb6100b.jpg", Нагабандхам: Тайна священного сокровища (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-425.rtbcdn.ru/hls-vod/MpgYxcJAsFigx_7Kvjm9yw/1796492591/2696/0x5000039ce83bb73d/144d4647f0f34b10a12ad8563d0b5638.mp4.m3u8?i=1920x800_2678&streams=v1a1
@@ -720,9 +738,6 @@ https://river-4-419.rtbcdn.ru/hls-vod/OPhTkhGHuHVSZIHm37tw_A/1796492594/2209/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-29/a4/91/a491fcf824df859e971d0fc5e3df07e8.jpg", Колония (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/P0fuu1AxuS2IUrvN38Mz3Q/1796492595/2690/0x5000039ce8688255/e712456f8a2d492ab56fe83909fbc85e.mp4.m3u8?i=1920x1080_6201&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-29/d9/9c/d99c98923e0ea9c8bc8453f167a04a7d.jpg", Королевский страж (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-419.rtbcdn.ru/hls-vod/YBUpCoPfd5RM7fQUaoRxWg/1796492595/3552/0x5000c500faecedce/0c8be1ca85c44ae2bb386f1b4e95b4a7.mp4.m3u8?i=1920x1080_2127&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-29/2d/0c/2d0c85776dcd615441286209deeac198.jpg", Динк (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-440.rtbcdn.ru/hls-vod/KjfCTBg5GTpQvMJliAX-hw/1796492595/2512/0x5000039ce83a0e11/15d8d5f532734f12b99251eac956d01c.mp4.m3u8?i=1280x584_4449&streams=v1a1
@@ -741,6 +756,9 @@ https://river-4-423.rtbcdn.ru/hls-vod/Qir1M9zLST2BveaYrNYZ4Q/1796492597/2207/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-22/e4/fa/e4fad9c2e14e5235618b920ce1b1c42e.jpg", Мандалорец и Грогу (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/UuYjkQj2NZkVV6J8OOmPbQ/1796492597/3560/0x5000c500fadf8368/789a582545cd4e75966e8562d7573907.mp4.m3u8?i=3840x2160_5228&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/84/81/848189581919475471981e44964f4e0c.jpg", Мандалорец и Грогу (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/iMxzERoBSEpZEF1l0d9NGQ/1796492635/3410/0x5000c500c8293a04/359b5632d03143ea80fc6a875dec1770.mp4.m3u8?i=1280x536_949&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-20/b2/bb/b2bb09c1aafecadfc460500dc5cdf5c0.jpg", Шампанское (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-3-370.rtbcdn.ru/hls-vod/AFOC3Wc_MCF4KyNnzXP8eQ/1796492597/3582/0x5000c500fad7d098/0f515df7689e4e24927aaa8f5404f27d.mp4.m3u8?i=848x352_452&streams=v1a1
@@ -756,9 +774,6 @@ https://river-4-442.rtbcdn.ru/hls-vod/hOB8JJR2NWU--O_SsJWvxw/1796492598/2205/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-20/05/6b/056b8db06051d4f033868862b1b016a2.jpg", Когда не ожидаешь (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-6-606.rtbcdn.ru/hls-vod/G_xyKwO6hY_hUrWI5IWt-A/1796492599/2460/0x5000c500e8774f78/bc9818c3b5074565b83f9334a9df6ab7.mp4.m3u8?i=1920x1080_2849&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-19/5b/a6/5ba6caa402ec9c52e008669b70f8c766.jpg", Материнская гордость (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
-https://river-4-403.rtbcdn.ru/hls-vod/YWUzY_12oJTBeepnNo9dpA/1796492599/3554/0x5000c500fad6b32c/22c41f827d714716a1e2a9e3aa0df95e.mp4.m3u8?i=1920x800_6606&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-19/61/cc/61cc7577112abec5c252f80cf0c175e8.jpg", Золотое божество: Нападение на тюрьму Абасири (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-473.rtbcdn.ru/hls-vod/qLloMqkW2RBe3YX_Ymx79g/1796492599/2560/0x5000039ce8635859/bd3f9f9da9b34d2da2ef398106f2397c.mp4.m3u8?i=1920x1080_2926&streams=v1a1
@@ -771,9 +786,6 @@ https://river-4-457.rtbcdn.ru/hls-vod/WbG57qbmVjUrKfgLBK7Bfg/1796492600/3554/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-16/63/6b/636b6725cedc044c029e895d3b2b6ddc.jpg", Джуманджи: Тёмный уровень (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-3-3124.rtbcdn.ru/hls-vod/COfVLnHDtZI7-GtY88oiVA/1796492600/3378/0x5000c500fa775dc2/0034ede5513f47b08bd72f2cf4497c34.mp4.m3u8?i=1920x800_1646&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-16/53/8b/538b63a7cd158e2c537e1f67569551f5.jpg", Святилище (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-419.rtbcdn.ru/hls-vod/wDscxU3wSThR-zPV5SyEvQ/1796492600/3554/0x5000c500fad6b32c/2f401081b64a4bf7a1a3a56a62fcabbb.mp4.m3u8?i=1920x912_1652&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-15/09/50/09506f7daa708a9736868eb0e072fe7a.jpg", В шаге от боя (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-4-477.rtbcdn.ru/hls-vod/CDa8cv5gRLd0fvMBiAWbaA/1796492601/3554/0x5000c500e9ecf9c4/4f5e8dc1732148bf93a221fdf8d1858c.mp4.m3u8?i=848x352_523&streams=v1a1
@@ -786,9 +798,6 @@ https://river-4-483.rtbcdn.ru/hls-vod/N5bzUzoP4fujHZdk0fwWhw/1796492601/3582/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-14/03/26/032682c7811c6e9f02dd7504ed2e7553.jpg", Дорогие родители (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-435.rtbcdn.ru/hls-vod/4Ob7jxK2Al4-gHft0oTYqA/1796492602/2604/0x5000039ce8639341/2983b38393bf4916897718487aced68d.mp4.m3u8?i=848x352_561&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-14/e3/9f/e39fd6fd946dff97a133ba54cf76024b.jpg", Материнская гордость (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-418.rtbcdn.ru/hls-vod/h8cVKdvJIeQbUBw1gz2Mmw/1796492602/3544/0x5000c500fae077db/35003748aaa14f998fcf95ed5a66630f.mp4.m3u8?i=1920x1080_4575&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-03/9e/c5/9ec570288740ee6560ee96a53ea152b0.jpg", Зараза (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-3-3124.rtbcdn.ru/hls-vod/xUeu0jGrH_3ACV9jx6rRTw/1796492602/3398/0x5000c500fa6e8e4a/de88d82fd84f463a9a1d2d256246f3d2.mp4.m3u8?i=1920x800_2338&streams=v1a1
@@ -873,6 +882,9 @@ https://river-4-477.rtbcdn.ru/hls-vod/gZ1tjAHeP1OkQSaucITRTQ/1796492614/3554/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-30/10/38/10382b11061db494cd81fcf1feb107b6.jpg", Гражданин-мститель (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-437.rtbcdn.ru/hls-vod/D8nqNpmx3EL3XCo9SqQJAg/1796492615/3548/0x5000c500fad6b283/d2a6701a96b04f3a980488bf4aad9f14.mp4.m3u8?i=1920x800_2738&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/88/c2/88c2a979599df9c4d50b6f7dee300b17.jpg", Гражданин-мститель (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-437.rtbcdn.ru/hls-vod/DcchFKsQVUoV3B42f8W-DQ/1796492619/3554/0x5000c500fad7c13f/4d66564a3b654be69411dfce2c3a8fed.mp4.m3u8?i=1920x800_2738&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-01/c7/5e/c75e4779d454d38d10794815697328a0.jpg", Смерть Робин Гуда (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-437.rtbcdn.ru/hls-vod/pavTS75ZyDAsJqhsKd_VUw/1796492615/3258/0x5000c500db3b2ac9/8c936e65f842468d8a3732d2f26aaf6d.mp4.m3u8?i=1920x1040_2279&streams=v1a1
@@ -903,9 +915,6 @@ https://river-4-418.rtbcdn.ru/hls-vod/FDqPgneVH_b_aQaJbHhJfw/1796492618/3320/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/e5/ac/e5ac1bbe0934a97070952385a4d103a2.jpg", Через тернии к звёздам (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-473.rtbcdn.ru/hls-vod/6kbxKQXZO0pA9FC6-1QROQ/1796492619/2564/0x5000039ce8621ddd/271cb8990ad44da993cbba04e11414fd.mp4.m3u8?i=1920x800_2872&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/88/c2/88c2a979599df9c4d50b6f7dee300b17.jpg", Гражданин-мститель (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-437.rtbcdn.ru/hls-vod/DcchFKsQVUoV3B42f8W-DQ/1796492619/3554/0x5000c500fad7c13f/4d66564a3b654be69411dfce2c3a8fed.mp4.m3u8?i=1920x800_2738&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/5e/70/5e70c7195cbcd80df1a0b9c375a0a538.jpg", Рондальи (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-425.rtbcdn.ru/hls-vod/gaaGr4F5ceCdhCTT591GUg/1796492620/3490/0x5000c500faded44c/fc87c4311f4e420199a00b7353d67646.mp4.m3u8?i=848x352_1465&streams=v1a1
@@ -945,6 +954,9 @@ https://river-4-436.rtbcdn.ru/hls-vod/JAzufYxj0y5wBaHWX_E4eQ/1796492624/3548/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/ab/8b/ab8b65305c02188c54083977b3374b2e.jpg", Необычайно умные создания (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-452.rtbcdn.ru/hls-vod/v3nDkFF1gnUnpMOhabJpzg/1796492625/2078/0x5000c500f1df4aa2/62d7d76f7dac40749c29509210786abd.mp4.m3u8?i=1920x1080_4717&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-13/c5/1a/c51a04cf49c02589edcc7a83c8e0af3c.jpg", Необычайно умные создания (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-441.rtbcdn.ru/hls-vod/Bi8CpwqHrHDky-M-vnI29A/1796492638/3486/0x5000c500faece860/af37326d3ba44f5fb8da1213cb58b5e6.mp4.m3u8?i=1920x1080_2148&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/55/e9/55e961d8875e9d8e73aea49de8f538a4.jpg", Глубокие воды (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/0Api7UHjY_yS4773NSc_bw/1796492626/3328/0x5000c500e9cf31df/f1edd86b15b142de90e58f12dc30678a.mp4.m3u8?i=1920x800_3685&streams=v1a1
@@ -981,6 +993,9 @@ https://river-4-427.rtbcdn.ru/hls-vod/JoAiJFfZIqbUe_-a7NBb_g/1796492631/3346/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-06/8e/2b/8e2bf4bbf248edf1517a6fb0e92614e4.jpg", Меченая (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-452.rtbcdn.ru/hls-vod/nUbxyE0oqoaY0sjS3EdFPg/1796492631/3486/0x5000c500faecc076/310df5e42d8c40e181aff79b9dadba82.mp4.m3u8?i=1920x1080_1572&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-06/de/50/de50fcb6c1131f57bb7c8b0c16abd803.jpg", Меченая (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/DdNp3RcR_byEBDE4UURkSA/1796492633/3378/0x5000c500fa77b295/8fb276da01ed46e28aa5960e0fd21af2.mp4.m3u8?i=1920x1080_1572&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-08/42/29/42290b9509861c746e79764d7b800aeb.jpg", Стервятники (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-425.rtbcdn.ru/hls-vod/YU_jQCr0RjRtsHP4BRCY3A/1796492631/3340/0x5000c500e986c40b/c282734500fa4d9eabdd8b7ce561120d.mp4.m3u8?i=1920x800_2594&streams=v1a1
@@ -999,18 +1014,12 @@ https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/_-M4MBNySc5PLWm_NesKOw/1796492633/
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-03/40/5d/405d78da7c20e1842d058ca9d6d5d050.jpg", Жизнь как сказка (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-427.rtbcdn.ru/hls-vod/g6vVLOGTyBy77peBuRIfFw/1796492633/2223/0x5000c500e7525ce6/be251ce08049498aa424844fb7f3d30c.mp4.m3u8?i=800x480_368&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-06/de/50/de50fcb6c1131f57bb7c8b0c16abd803.jpg", Меченая (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/DdNp3RcR_byEBDE4UURkSA/1796492633/3378/0x5000c500fa77b295/8fb276da01ed46e28aa5960e0fd21af2.mp4.m3u8?i=1920x1080_1572&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-24/ed/3c/ed3ca9ec3e61a7b8ed81784f9f7a5b5e.jpg", Дамы вперед (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-416.rtbcdn.ru/hls-vod/VbltowDbJs4jXkWdVsw7zA/1796492634/2209/0x5000c5007446cce6/1dec6c363ad1412398af319d91b663ec.mp4.m3u8?i=1920x1080_1917&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-27/0f/a0/0fa0178ac7a2b13255fca5513f6aeaff.jpg", Следствие ведут овечки (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/9pnfVGTLf9nhQS5C6CNzdQ/1796492634/3558/0x5000c500fadee619/188a7f28d64849e4bbd70f6523c510ab.mp4.m3u8?i=1920x960_2619&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-22/84/81/848189581919475471981e44964f4e0c.jpg", Мандалорец и Грогу (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/iMxzERoBSEpZEF1l0d9NGQ/1796492635/3410/0x5000c500c8293a04/359b5632d03143ea80fc6a875dec1770.mp4.m3u8?i=1280x536_949&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-28/c4/97/c49751aa954ee6fd115492911460a228.jpg", Кровь Дель Торо (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-480.rtbcdn.ru/hls-vod/g8Q7eia9UROEf99n--y76Q/1796492634/3478/0x5000c500faed11da/cc1e8cf81adf4518911ea3bdb2775efe.mp4.m3u8?i=1920x1080_3052&streams=v1a1
@@ -1038,9 +1047,6 @@ https://river-4-422.rtbcdn.ru/hls-vod/hLh8TKkUkC5ESL5YKAyEYg/1796492637/2506/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-20/96/3b/963bcc926b17d4173911b21a7c26643f.jpg", Поцелуй вампира (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-6-606.rtbcdn.ru/hls-vod/R5eHFSmNtxJV91mqYy3w_g/1796492637/2185/0x5000c500e750ee53/74d6eae5bdd44dffa26ab65f93f3caeb.mp4.m3u8?i=1920x1080_2570&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-13/c5/1a/c51a04cf49c02589edcc7a83c8e0af3c.jpg", Необычайно умные создания (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-441.rtbcdn.ru/hls-vod/Bi8CpwqHrHDky-M-vnI29A/1796492638/3486/0x5000c500faece860/af37326d3ba44f5fb8da1213cb58b5e6.mp4.m3u8?i=1920x1080_2148&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-20/28/f3/28f30305e0a53bb6fda6531e3dd1e86f.jpg", Мать Мария (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-427.rtbcdn.ru/hls-vod/npTjya4K1lRQW7TOGbv0ag/1796492638/3492/0x5000c500fae90ddb/961fd33d421b47f6b22ca66e52e00e32.mp4.m3u8?i=1920x800_1591&streams=v1a1
@@ -1062,9 +1068,6 @@ https://river-4-418.rtbcdn.ru/hls-vod/zG37qLUKA5RGqp7w4UGaJQ/1796492640/2466/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-11/6c/92/6c92999efd8f0ca4db0cf1e21177e9a8.jpg", Вершина (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/aYrPtHkRk3cnw9gjP_SpVw/1796492640/3490/0x5000c500faded42b/6a048859902d4adb8d1ea099d5c570ce.mp4.m3u8?i=1920x1080_3202&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-14/1c/ac/1cac5d51553e14d4c4a9ac42b66d15e8.jpg", В чужой шкуре (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-441.rtbcdn.ru/hls-vod/J-W5CGaY99imNFgUIP0W4w/1796492640/3490/0x5000c500fad7f031/8141bb2ffce241a2912ed30d9139e2a4.mp4.m3u8?i=1920x1080_5136&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/43/ca/43cac71c521fef1be98915057d066d52.jpg", Цена прощания (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-441.rtbcdn.ru/hls-vod/4pnGnPRpIUa-KkbEe1owGQ/1796492640/3490/0x5000c500faecef0d/558257d4bdca4a708bd5928bf9b34ad8.mp4.m3u8?i=1920x1080_1283&streams=v1a1
@@ -1119,6 +1122,9 @@ https://river-4-428.rtbcdn.ru/hls-vod/I0o9gVgza1776dsOmbO6sQ/1796492648/2209/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-06/44/8e/448e9233252a1798a60dd21c18473c86.jpg", Прикоснись ко мне (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/H9kfG7yKI_w1eXpjmeFUfg/1796492648/3296/0x5000c500e9d380e7/7f1b1e191f74482c93d3d508c414ba27.mp4.m3u8?i=1920x1080_2092&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/58/76/5876253ccd75fcf8213d341364bb216c.jpg", Прикоснись ко мне (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-419.rtbcdn.ru/hls-vod/tVzYz_LFG7B0NanL03c2VQ/1796492658/2684/0x5000039ce8399edd/a2ad9999d9a04b0895496d46bb5c32d5.mp4.m3u8?i=1920x1080_3557&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-22/99/22/99223ad6668948441885995272e29907.jpg", Соседки по комнате (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-475.rtbcdn.ru/hls-vod/lYCF2RT34B_IPMIVwOlMyA/1796492648/3258/0x5000c500db3b2ac9/7a789fac4ba6430585863594aa185fdd.mp4.m3u8?i=1920x1080_2996&streams=v1a1
@@ -1176,9 +1182,6 @@ https://river-4-457.rtbcdn.ru/hls-vod/i0jC5yfnvq4lWPiKRIKLCQ/1796492657/2211/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/0c/e8/0ce8ba36c45c9b738a29f5b5e915a479.jpg", В паутине обмана (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-457.rtbcdn.ru/hls-vod/D2zA68UKcVhoxtW2S2kdzQ/1796492657/3354/0x5000c500e9cdaa5a/fffb5372a664413ca50c0fcffa0daa7b.mp4.m3u8?i=1920x848_1749&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/58/76/5876253ccd75fcf8213d341364bb216c.jpg", Прикоснись ко мне (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-419.rtbcdn.ru/hls-vod/tVzYz_LFG7B0NanL03c2VQ/1796492658/2684/0x5000039ce8399edd/a2ad9999d9a04b0895496d46bb5c32d5.mp4.m3u8?i=1920x1080_3557&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-06/7d/7c/7d7c07043076bc666e4bec10d25e1468.jpg", Ночная смена (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-419.rtbcdn.ru/hls-vod/40mZMFLOVshIH27Bzlw2aA/1796492658/2560/0x5000039ce840191d/ea85eca15de243d6b6e003c05fe31258.mp4.m3u8?i=1920x960_3123&streams=v1a1
@@ -1200,6 +1203,9 @@ https://river-4-451.rtbcdn.ru/hls-vod/MM8fwqV9_eo-r5zAERTHaw/1796492661/2518/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-10/b0/92/b092ff77b5b6b8fac98a214ad669d3d2.jpg", Проект Конец света (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-416.rtbcdn.ru/hls-vod/_5GrXvfaxImmnWf31uy58g/1796492662/2656/0x5000039ce83bb7d1/52e1e511b5ad48bf9eaf9daffb4924a1.mp4.m3u8?i=1920x1040_4200&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/b8/9f/b89f81436eabd4be232a4fad6fdc50b2.jpg", Проект Конец света (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
+https://river-3-347.rtbcdn.ru/hls-vod/1D9KrS3Q9hsKrq_vJXomXw/1796492669/3500/0x5000c500e9cf45e9/2c4ac21e317e44a09e31dfee700b6262.mp4.m3u8?i=3840x2160_10830&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-06/09/4e/094e154b788ba81f66ca499896b8d5c6.jpg", Мир Гарри Поттера: Мастерство стоящее за магией (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-451.rtbcdn.ru/hls-vod/40WLPGtCdbXSb7TsHAI7Fw/1796492662/2231/0x5000c5007446d280/e5c79e630a3e4d328f9f8d23e2d1c963.mp4.m3u8?i=1920x1080_3240&streams=v1a1
@@ -1209,6 +1215,9 @@ https://river-4-419.rtbcdn.ru/hls-vod/NUpLPCZSRj0fqykHiV1YLg/1796492663/1802/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-07/ff/44/ff4402107867b7343956fe46e56b480c.jpg", Невеста (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-451.rtbcdn.ru/hls-vod/KwQYtj8ZDomOurCYGXALHg/1796492663/2562/0x5000039ce8705901/d96efc62c6e34c498b9a1060df89a504.mp4.m3u8?i=1920x1080_1433&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-26/45/0a/450ac8d8430c3916f02026de578055b7.jpg", Невеста (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-473.rtbcdn.ru/hls-vod/Avfd5dzxvn1dFmF6GC6XiA/1796492688/3312/0x5000c500e9ebef4c/6dd0fc4cf832400c8dadc6944a5c805a.mp4.m3u8?i=1920x800_1645&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-09/07/21/07218a1130da5dca37da3fb74eadfb16.jpg", Звёзды между нами (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-425.rtbcdn.ru/hls-vod/iRNV5qmV8VKDTQWgi5w5PA/1796492663/1889/0x5000c500e4d52a59/d50e8eefb30d493894aea82a1799e5a3.mp4.m3u8?i=1920x1080_2804&streams=v1a1
@@ -1224,9 +1233,6 @@ https://river-3-347.rtbcdn.ru/hls-vod/VJj4hh5VI8i6gX0eGwwRJA/1796492667/2508/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-30/7a/63/7a638bf27ab1688f76122c2a61872a6a.jpg", Сирота (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-423.rtbcdn.ru/hls-vod/IzXnFQav2HdmQsBgT53A8w/1796492667/2644/0x5000039ce86a04dd/7be5bfcc191644c39c9aa7a241cbac57.mp4.m3u8?i=1920x1080_1718&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/b8/9f/b89f81436eabd4be232a4fad6fdc50b2.jpg", Проект Конец света (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
-https://river-3-347.rtbcdn.ru/hls-vod/1D9KrS3Q9hsKrq_vJXomXw/1796492669/3500/0x5000c500e9cf45e9/2c4ac21e317e44a09e31dfee700b6262.mp4.m3u8?i=3840x2160_10830&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-29/a3/20/a320a575498ffee860969ec56a4c9d0f.jpg", Аватар: Пламя и пепел (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-483.rtbcdn.ru/hls-vod/ZnuKT082UQOwi5hK_daAgQ/1796492669/2576/0x5000039ce833a301/bec06847970f46598e56fa317189e3ea.mp4.m3u8?i=1920x1040_5662&streams=v1a1
@@ -1248,9 +1254,6 @@ https://river-4-424.rtbcdn.ru/hls-vod/DvkOZj_Fc3J3dGNrYh0Isw/1796492675/2562/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-01/30/87/3087399345b194c6a1239d99414d4b31.jpg", Куколка (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-419.rtbcdn.ru/hls-vod/s0ElQi906TeK3RrryCTUmA/1796492674/2504/0x5000039ce861bcb5/605c06391ecd43e3a90cb378c3cac0ce.mp4.m3u8?i=1920x1040_4660&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-02/03/1b/031b43d8702ca9110eb54e0d873e5233.jpg", Агентура (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-423.rtbcdn.ru/hls-vod/CgzDS2huOR_ls-jIAXozCA/1796492676/2650/0x5000039ce868ff61/6bfbf4bb8ca943678c76f0cbfdc2be95.mp4.m3u8?i=1920x1080_1822&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-02/1b/06/1b068e6884c94f38c46f45923a4b0702.jpg", Ешь молись лай (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-472.rtbcdn.ru/hls-vod/6bVrviz-udncem2SRfnpDg/1796492676/2516/0x5000039ce8383181/4072e6bd298c41608b635915b177ab5e.mp4.m3u8?i=1920x1080_3219&streams=v1a1
@@ -1278,12 +1281,18 @@ https://river-4-438.rtbcdn.ru/hls-vod/Faa0gdSeOMK4ALhj5__9Ig/1796492682/2648/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/f3/f7/f3f74d97f30eecefdf44d9c9862ad83b.jpg", Война миров (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-4-423.rtbcdn.ru/hls-vod/aubI4zOy-343SivmTeod5Q/1796492683/3312/0x5000c500e9ebfbd5/890e1c06d065421da24c2801ad516135.mp4.m3u8?i=1920x1080_3266&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-16/65/b0/65b0de567ad13fe643a12860234949ad.jpg", Война миров (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-478.rtbcdn.ru/hls-vod/cA4bC9J2NpaJacTgkuNZEg/1796492692/2462/0x5000c500e883978e/58fb89d596334c3a8a2503b49799b058.mp4.m3u8?i=1920x1080_3266&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/a4/2a/a42ad39ce349b1eef4f62ae13bea7847.jpg", Палестина 36 (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-442.rtbcdn.ru/hls-vod/T3xpiNFHgf_bPZCKIWyF4A/1796492683/3348/0x5000c500e9eec47b/d841386b4a3646b1b8553939f2eb9d40.mp4.m3u8?i=1920x800_2452&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-13/f3/e2/f3e24fa4cd40abb0bec209eeacce775a.jpg", Благодаря купидону (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-452.rtbcdn.ru/hls-vod/HT3g7rhQcWTCP1gPdQeWLQ/1796492684/2702/0x5000039ce8400af5/54efacfe33cb4c18a72dfe306ace063b.mp4.m3u8?i=1920x1080_2036&streams=v1a1
+#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-19/88/99/8899225a5a502a4e249f28648c726639.jpg", Благодаря купидону (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-6-602.rtbcdn.ru/hls-vod/IPkDQr5vPMJCTCMvVFq3XA/1796492696/2544/0x5000039ce8633711/4b7613eb7b1040a9816681cc572d20f0.mp4.m3u8?i=1920x1080_2036&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-19/c0/69/c069f306d80b09c41ff57a77165113ad.jpg", Ледяной драйв 2: Возмездие (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/T3VcZlsVJzwSYa1y_fSdwA/1796492684/2566/0x5000039ce83802fd/f198904cd14a4c138ac4bf9da1a4e6b6.mp4.m3u8?i=3840x2080_6411&streams=v1a1
@@ -1305,9 +1314,6 @@ https://river-3-345.rtbcdn.ru/hls-vod/uT1_SXnr19l_B72jvi-iPg/1796492687/2179/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-25/4b/5b/4b5b4c3b477c0f155aa822cafc50374f.jpg", Всё что осталось (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-442.rtbcdn.ru/hls-vod/mxwpUNBviXt1c_9tUBXicw/1796492688/3336/0x5000c500e9ebfeda/2f6ea90eb1db4729af7eb1fb88e16273.mp4.m3u8?i=848x352_415&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-26/45/0a/450ac8d8430c3916f02026de578055b7.jpg", Невеста (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-473.rtbcdn.ru/hls-vod/Avfd5dzxvn1dFmF6GC6XiA/1796492688/3312/0x5000c500e9ebef4c/6dd0fc4cf832400c8dadc6944a5c805a.mp4.m3u8?i=1920x800_1645&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-13/fd/29/fd294d50a7bae727e8fe8c72271e186b.jpg", Стукач (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-4-442.rtbcdn.ru/hls-vod/_QZEBWRnR5aVes9SwGqzXQ/1796492689/2223/0x5000c500e45a5bb8/3fae40bb59e3430e832966db05906f4e.mp4.m3u8?i=1920x1080_1971&streams=v1a1
@@ -1323,9 +1329,6 @@ https://river-4-451.rtbcdn.ru/hls-vod/4vYNRPe4eZN56PWcjgnPww/1796492691/2518/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-20/04/53/04537d8040dca99f0b1161ffe7f4afe3.jpg", Голос Хинд Раджаб (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://river-4-418.rtbcdn.ru/hls-vod/SUds3S4mxzUymel3o0dKdQ/1796492691/3348/0x5000c500fa77ecb4/4d77eef34f1b48d8affbf508359b39c2.mp4.m3u8?i=848x352_406&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-16/65/b0/65b0de567ad13fe643a12860234949ad.jpg", Война миров (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-478.rtbcdn.ru/hls-vod/cA4bC9J2NpaJacTgkuNZEg/1796492692/2462/0x5000c500e883978e/58fb89d596334c3a8a2503b49799b058.mp4.m3u8?i=1920x1080_3266&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/9b/2b/9b2b63ab778d44f3ebb55d04db689cd8.jpg", Обитель (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-3-379.rtbcdn.ru/hls-vod/t42tGMOnD8on39Jbg1005g/1796492692/3390/0x5000c500fa776c53/d15eb5fbc88a4fcfb939cf863407777c.mp4.m3u8?i=1920x800_1190&streams=v1a1
@@ -1338,12 +1341,6 @@ https://river-4-427.rtbcdn.ru/hls-vod/4W5Blnr_SIpmRvsFgZbrPQ/1796492695/2504/0x5
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-18/a8/b1/a8b195ebb69b82a3ef4af52e926299c5.jpg", Крик 7 (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-6-604.rtbcdn.ru/hls-vod/SxzyuHA5najAF-ORHqYYwg/1796492696/3380/0x5000c500fa6e42dd/6bffcd9cecff4b53b1cd527ce1df4f8f.mp4.m3u8?i=1920x1080_1600&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-19/88/99/8899225a5a502a4e249f28648c726639.jpg", Благодаря купидону (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-6-602.rtbcdn.ru/hls-vod/IPkDQr5vPMJCTCMvVFq3XA/1796492696/2544/0x5000039ce8633711/4b7613eb7b1040a9816681cc572d20f0.mp4.m3u8?i=1920x1080_2036&streams=v1a1
-#EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-20/ec/d7/ecd77c2d3866cebb88461d2060c3fb9c.jpg", Магеллан (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-6-603.rtbcdn.ru/hls-vod/E5jiNzmSpt-OC_pKZMy4Uw/1796492697/3280/0x5000c500fa776b4e/26f4b1f6fa9a4815965981d7efe7776d.mp4.m3u8?i=1920x1080_2707&streams=v1a1
 #EXTINF:-1 group-title="Новинки кино" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-21/26/f3/26f35974161a2edb94aa852188c666f8.jpg", Острые козырьки: Бессмертный человек (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
 https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/-B8mG9wAzZWjDfECsSmVGg/1796492697/2640/0x5000039ce8405b65/08722fe0fd994498ba3546a2ee7c6797.mp4.m3u8?i=1920x1080_2045&streams=v1a1
@@ -3015,6 +3012,8 @@ https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/aVy7tVoTn-fI2Y367ZaSsg/1796492395/
 #EXTINF:-1 group-title="4К кино" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-12/92/3d/923d02ec744710d2fdbd5683f8d7a3c3.jpg", Трудная мишень (1993)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
 https://river-ntv-comc-d403.rtbcdn.ru/hls-vod/vx5k3tAdalmke5Wb08TNRw/1796492395/2696/0x5000039ce83bb73d/b7d3fb062a4444fbb809e0557f7e79b0.mp4.m3u8?i=3840x2160_12572&streams=v1a1
+
+
 
 
 
@@ -33823,6 +33822,7 @@ https://river-4-428.rtbcdn.ru/hls-vod/ceNRgrB6NWgkybkCKHzJlw/1796477550/3338/0x5
 #EXTINF:-1 group-title="Разрушители легенд" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-23/4c/6f/4c6fc85d62bb27e0ae1e31656218d45a.jpg", 16 сезон 8 серия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
 https://river-4-473.rtbcdn.ru/hls-vod/r4n3B4ZZiXMn2Jim1l-Dow/1796477551/3380/0x5000c500fa6e4ab5/8c38cc2d3eec47dbbfad7e687200e2ee.mp4.m3u8?i=1920x1080_5426
+
 
 
 
