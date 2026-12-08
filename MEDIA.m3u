@@ -3086,9 +3086,6 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/CH5zeZS3hGe-S_J45CY8Ag/1797109150
 
 
 
-
-#EXTINF:-1 group-title="Фильмы", Кино и сериалы без перерывов 24/7
-https://kizug.xyz/s/N2Bbp0vzwyRW/e1883f98b2ae/341980.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_mult" tvg-logo="https://www.dropbox.com/scl/fi/d1f5m7m51pq2enwczsike/NASHE_ANIME_KIZUG.jpg?rlkey=13iw2rkfw34u9or1noyme7p2k&st=yaap3jqz&dl=1", НАШЕ АНИМЕ
 https://kizug.xyz/s/N2Bbp0vzwyRW/822af8fa7aaf/443084.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_mult" tvg-logo="https://www.dropbox.com/scl/fi/zssz164ukn8bveov2nivq/wasabi_kizug.png?rlkey=znu6rt4ce4f1gocvandav7id2&st=z6iguj86&dl=1", Wasabi НЕ НАШЕ АНИМЕ
@@ -3117,6 +3114,20 @@ https://kizug.xyz/s/N2Bbp0vzwyRW/9fd23b68976c/443095.m3u8
 https://kizug.xyz/s/N2Bbp0vzwyRW/09d272d26b2d/443096.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/0/04/%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A2%D0%92_2_%28%D0%BC%D0%B8%D0%BD%D0%B8%29.png/revision/latest/scale-to-width-down/250?cb=20210611180027&path-prefix=ru", КОМЕДИЙНЫЕ ФИЛЬМЫ
 https://kizug.xyz/s/N2Bbp0vzwyRW/d6ae839de4be/443097.m3u8
+#EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://static.okko.tv/images/v4/2cbe5e8e-74ae-43b2-9e99-1e061a4d1f9d", ПРИКЛЮЧЕНЧЕСКИЕ ФИЛЬМЫ
+https://kizug.xyz/s/N2Bbp0vzwyRW/3a1649d6064c/493842.m3u8
+#EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRphYM8mllnl_T6FOvztMcxaQT18d6EJ3IwjP9VhSsNzgswX496P4WLqEpZ&s=10", УЖАСЫ И ХОРРОРЫ
+https://kizug.xyz/s/N2Bbp0vzwyRW/61b675e74714/493843.m3u8
+#EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa7-GNvqXFSKfkzUYowZsdqviyUiFp3Xr59dLRd40Mz_fY3YF-I4xELDE&s=10", КРИМИНАЛЬНЫЕ ФИЛЬМЫ
+https://kizug.xyz/s/N2Bbp0vzwyRW/0f309c68f850/493844.m3u8
+#EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRacvDLTGmZLHgs2wogAUyLdlSQ70LYnH_AD55iG3qO9lbrYDHTmGdEAfE&s=10", ТРИЛЛЕРЫ
+https://kizug.xyz/s/N2Bbp0vzwyRW/f9f6571af780/493845.m3u8
+#EXTINF:-1 group-title="Фильмы", КИНО и ЖИЗНЬ
+https://kizug.xyz/s/N2Bbp0vzwyRW/da4d21c0791b/493864.m3u8
+#EXTINF:-1 group-title="Фильмы", FX
+https://kizug.xyz/s/N2Bbp0vzwyRW/a2145d881dba/493865.m3u8
+#EXTINF:-1 group-title="Фильмы", FX LIFE
+https://kizug.xyz/s/N2Bbp0vzwyRW/b0c52e1d08ca/493866.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://i.pinimg.com/474x/39/12/ab/3912abaa5ec4ee369069afa700dbc55c.jpg", ЭКШН ФИЛЬМЫ
 https://kizug.xyz/s/N2Bbp0vzwyRW/eafe91e143f2/443098.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://cdn-lb.sibset.ru/cms/public/archive/b2c_catalog/microTV/cinema-v4.png", Кино и сериалы
@@ -3131,8 +3142,6 @@ https://kizug.xyz/s/N2Bbp0vzwyRW/3961fd087fa3/443102.m3u8
 https://kizug.xyz/s/N2Bbp0vzwyRW/3787e130022b/443103.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://thumbs.dreamstime.com/b/%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF-%D0%B2%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%B8%D0%BD%D0%BE-133914451.jpg", ТВОЙ КИНОТЕАТР
 https://kizug.xyz/s/N2Bbp0vzwyRW/a6bead457a65/443104.m3u8
-#EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSChz0cRlujuE8XYHRkd4aRYYsGPa9MToTZqKtX3bsFiTBhylkCVUGMPSoU&s=10", Sony Cine
-https://kizug.xyz/s/N2Bbp0vzwyRW/0d6351d398c4/443105.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://ritsatv.ru/files/poster/medium/901699.webp", EPIC MEDIA
 https://kizug.xyz/s/N2Bbp0vzwyRW/bf406232b6f5/443106.m3u8
 #EXTINF:-1 group-title="Фильмы" tvg-id="no_epg_cinema" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_NgD6m67zElE7-ZMvcp0uh19oOWq1eKihvyS_f4_9mw&s=10", EPIC MEDIA Love
