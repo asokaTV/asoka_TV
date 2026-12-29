@@ -5102,12 +5102,6 @@ https://cityeden.catcast.tv/content/46209/index.m3u8?password=
 https://cityeden.catcast.tv/content/34246/index.m3u8?password=
 
 
-
-
-
-
-#EXTGRP:🧸 ДЕТСКИЕ
-https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=CTC_Kids.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id=".Black" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/6e97516280d01bbd76a8f4232c135d83.png?d=1792069280" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/6e97516280d01bbd76a8f4232c135d83/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",.Black HD
 http://tv.bcumedia.pro/6e97516280d01bbd76a8f4232c135d83/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id=".Red" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/b65894ab987b2d22d4b7fe131b9188e1.png?d=1792070485" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b65894ab987b2d22d4b7fe131b9188e1/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",.Red HD
